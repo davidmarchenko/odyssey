@@ -1,8 +1,8 @@
 # Odyssey
 
-A single-page web application for the [Odyssey](https://odyssey.ml) real-time AI video generation API. Connect with your API key, generate video from text or image prompts, interact with live streams, manage recordings, and run scripted simulations -- all from the browser.
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-yellow.svg)
 
-![License](https://img.shields.io/badge/license-MIT-blue)
+Generate and interact with AI video streams in real time, right from your browser. This is a single-page web application for the [Odyssey](https://odyssey.ml) real-time AI video generation API — connect with your API key, generate video from text or image prompts, interact with live streams, manage recordings, and run scripted simulations.
 
 ## Features
 
@@ -20,7 +20,7 @@ A single-page web application for the [Odyssey](https://odyssey.ml) real-time AI
 
 ## Demo
 
-<!-- TODO: Add screenshot or video demo -->
+> Screenshots and demo videos coming soon. To see it in action, follow the [Getting Started](#getting-started) instructions below.
 
 ## Getting Started
 
@@ -85,6 +85,10 @@ import { Odyssey } from 'https://esm.sh/@odysseyml/odyssey';
 
 - [Odyssey API access](https://odyssey.ml) with a valid API key
 - Any modern web browser with WebRTC support
+
+## Deployment
+
+Since this is a single HTML file with no build step, you can deploy it anywhere that serves static files — including **GitHub Pages**. Simply push `sample-app.html` to your repo, enable GitHub Pages in your repository settings, and it's live.
 
 ## License
 
